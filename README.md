@@ -30,7 +30,7 @@ Currently: Working as an Apprentice at Flatiron School(https://flatironschool.co
 ---
 
 ## 📚 Currently Learning / Expanding
-
+![LoRA/QLoRA](https://img.shields.io/badge/LoRA%20%2F%20QLoRA-Fine--Tuning-6E40C9?style=flat)
 ![Rust](https://img.shields.io/badge/Rust-000000?style=flat&logo=rust&logoColor=white)
 
 ---
